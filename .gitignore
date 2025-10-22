@@ -1,0 +1,18 @@
+# Virtual environments
+venv/
+.env/
+# Add this line to your .gitignore file
+.env
+# Local databases and vector stores
+backend/chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

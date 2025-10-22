@@ -1,0 +1,9 @@
+langchain 
+langchain-community 
+langchain_groq 
+sentence-transformers
+chromadb 
+deep-translator 
+langdetect
+fastapi
+uvicorn

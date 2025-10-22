@@ -1,0 +1,6 @@
+langchain 
+langchain-community 
+sentence-transformers
+chromadb 
+deep-translator 
+langdetect
